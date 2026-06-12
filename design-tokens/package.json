@@ -11,6 +11,6 @@
     "check:drift": "bash check-drift.sh"
   },
   "devDependencies": {
-    "tsx": "^4.21.0"
+    "tsx": "^4.22.4"
   }
 }
